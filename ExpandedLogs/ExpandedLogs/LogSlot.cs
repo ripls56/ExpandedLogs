@@ -15,17 +15,14 @@ namespace ExpandedLogs
         /// <summary>
         /// Slot number
         /// </summary>
-        public string slot;
-
-        /// <summary>
-        /// Item name
-        /// </summary>
-        public string name;
+        public string Slot;
 
         /// <summary>
         /// Stack size
         /// </summary>
-        public int stackSize;
+        public int StackSize;
+
+        public string Code;
 
         /// <summary>
         /// Just map function, map from ingame <see cref="ItemSlot"/> to <see cref="LogSlot"/>
@@ -36,20 +33,10 @@ namespace ExpandedLogs
         {
             return new LogSlot
             {
-                slot = item.BackgroundIcon,
-                name = SafeGetName(item),
-                stackSize = item.StackSize,
+                Slot = item.BackgroundIcon,
+                StackSize = item.StackSize,
+                Code = item.Itemstack?.Collectible?.Code.ToString()
             };
-        }
-
-        private static string SafeGetName(ItemSlot item)
-        {
-            var name = item.GetStackName();
-            if (name == null)
-            {
-                name = "Empty";
-            }
-            return name;
         }
     }
 }

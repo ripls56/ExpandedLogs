@@ -18,8 +18,8 @@
       "BreakBlock"
     ],
     "chunkEvents": [
-      "ChunkColumnLoaded",
-      "ChunkDirty"
+//      "ChunkColumnLoaded",
+//      "ChunkDirty"
     ]
   }
 }

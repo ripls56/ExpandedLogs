@@ -13,9 +13,9 @@ namespace ExpandedLogs
     /// </summary>
     class LogWorldData
     {
-        public string playeruid;
-        public int deaths;
-        public Vec3d coords;
+        public string Playeruid;
+        public int Deaths;
+        public Vec3d Coords;
 
         /// <summary>
         /// Just map function, map from ingame <see cref="IWorldPlayerData"/> to <see cref="LogWorldData"/>
@@ -27,9 +27,9 @@ namespace ExpandedLogs
         {
             return new LogWorldData
             {
-                playeruid = world.PlayerUID,
-                deaths = world.Deaths,
-                coords = LogPosUtils.AbsToRel(cords)
+                Playeruid = world.PlayerUID,
+                Deaths = world.Deaths,
+                Coords = LogPosUtils.AbsToRel(cords)
             };
         }
     }

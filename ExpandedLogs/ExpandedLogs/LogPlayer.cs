@@ -15,17 +15,17 @@ namespace ExpandedLogs
         /// <summary>
         /// Player nickname
         /// </summary>
-        public string nickname;
+        public string Nickname;
 
         /// <summary>
         /// Player unique id
         /// </summary>
-        public string uid;
+        public string Uid;
 
         /// <summary>
         /// World data
         /// </summary>
-        public LogWorldData worldData;
+        public LogWorldData WorldData;
 
         /// <summary>
         /// Just map function, map from ingame <see cref="IPlayer"/> to <see cref="LogPlayer"/>
@@ -37,9 +37,9 @@ namespace ExpandedLogs
 
             return new LogPlayer
             {
-                nickname = player.PlayerName,
-                uid = player.PlayerUID,
-                worldData = LogWorldData.FromGameWorldData(player.WorldData, player.Entity.Pos.XYZ)
+                Nickname = player.PlayerName,
+                Uid = player.PlayerUID,
+                WorldData = LogWorldData.FromGameWorldData(player.WorldData, player.Entity.Pos.XYZ)
             };
         }
     }

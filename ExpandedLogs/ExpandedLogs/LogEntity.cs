@@ -14,9 +14,9 @@ namespace ExpandedLogs
     /// </summary>
     class LogEntity
     {
-        public EnumEntityState state;
-        public EntityStats stats;
-        public Vec3d cords;
+        public EnumEntityState State;
+        public EntityStats Stats;
+        public Vec3d Cords;
 
         /// <summary>
         /// Just map function, map from ingame <see cref="Entity"/> to <see cref="LogEntity"/>
@@ -28,9 +28,9 @@ namespace ExpandedLogs
 
             return new LogEntity
             {
-                state = entity.State,
-                stats = entity.Stats,
-                cords = LogPosUtils.AbsToRel(entity.Pos.XYZ)
+                State = entity.State,
+                Stats = entity.Stats,
+                Cords = LogPosUtils.AbsToRel(entity.Pos.XYZ)
             };
         }
     }
